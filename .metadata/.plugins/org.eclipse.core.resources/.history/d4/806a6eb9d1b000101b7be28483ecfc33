@@ -1,0 +1,11 @@
+package helloWorld;
+
+public class HelperClass {
+
+	public String printHelloWorld() {
+		// TODO Auto-generated method stub
+		return "Hello World!";
+
+	}
+
+}
